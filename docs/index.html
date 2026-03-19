@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Field Notes</title>
+  <meta name="description" content="每周回看仓库、工具、工作流和阶段性结论的静态周刊站点。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Weekly Field Notes</p>
+        <h1>把每周做过的事，整理成以后还能看懂的上下文。</h1>
+        <p class="hero-text">
+          这里记录每周回顾、工具观察、仓库整理、AI 实验和下一步动作。
+          公开站点只保留适合公开的内容，私有细节继续沉淀在私有文档仓库里。
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#latest">查看最新一期</a>
+          <a class="button ghost" href="#archive">浏览归档</a>
+        </div>
+      </div>
+      <aside class="hero-panel">
+        <p class="panel-label">固定栏目</p>
+        <ul class="panel-list">
+          <li>本周回顾</li>
+          <li>仓库回看</li>
+          <li>工具/配置记录</li>
+          <li>下周行动</li>
+        </ul>
+      </aside>
+    </header>
+
+    <main>
+      <section id="latest" class="section">
+        <div class="section-head">
+          <p class="section-kicker">Latest</p>
+          <h2>最新一期</h2>
+        </div>
+        <article id="latest-post" class="feature-card">
+          <p class="muted">正在加载最新一期内容...</p>
+        </article>
+      </section>
+
+      <section class="section grid-section">
+        <div class="section-head">
+          <p class="section-kicker">Rhythm</p>
+          <h2>每期建议结构</h2>
+        </div>
+        <div class="grid-cards">
+          <article class="mini-card">
+            <h3>本周做了什么</h3>
+            <p>用三到五句话交代这周最关键的进展，不必追求完整，但要保证未来能快速恢复上下文。</p>
+          </article>
+          <article class="mini-card">
+            <h3>值得回看的仓库</h3>
+            <p>记录最近碰过的公开仓库、重点模块、遇到的问题和当时的判断，避免几个月后完全失忆。</p>
+          </article>
+          <article class="mini-card">
+            <h3>配置与工具变化</h3>
+            <p>只记关键变化：换了什么、为什么换、有没有副作用，别把周刊写成流水账。</p>
+          </article>
+          <article class="mini-card">
+            <h3>下周行动</h3>
+            <p>给下一周留 2 到 4 个动作项，最好是可以直接开工的句子，而不是空泛目标。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="archive" class="section">
+        <div class="section-head">
+          <p class="section-kicker">Archive</p>
+          <h2>归档列表</h2>
+        </div>
+        <div id="post-list" class="archive-list">
+          <p class="muted">正在加载归档...</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Weekly Field Notes</p>
+      <p>公开周刊用于回顾节奏与方法，私有资产请继续保存在私有仓库中。</p>
+    </footer>
+  </div>
+
+  <script src="./assets/site.js"></script>
+</body>
+</html>
