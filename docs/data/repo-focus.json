@@ -1,0 +1,67 @@
+[
+  {
+    "name": "Copool",
+    "url": "https://github.com/ZYQIO/Copool",
+    "type": "工具仓库",
+    "status": "持续打磨",
+    "summary": "围绕 Codex/ChatGPT 账号切换、用量管理和 API 代理整合出来的桌面工具仓库。",
+    "revisit": "当你想继续做桌面工具、账号编排、代理集成或 SwiftUI + Rust 组合方案时，先看它。",
+    "tags": [
+      "desktop",
+      "proxy",
+      "workflow"
+    ]
+  },
+  {
+    "name": "oneclaw",
+    "url": "https://github.com/ZYQIO/oneclaw",
+    "type": "AI / Agent 相关",
+    "status": "主力方向",
+    "summary": "把 AI agent 能力放到 Android 端的一条主线仓库，重点在移动端本地助手、工具能力和自动化编排。",
+    "revisit": "当你想恢复 Android 端 agent 设计、移动端助手交互或工具接入方案时，优先看它。",
+    "tags": [
+      "android",
+      "agent",
+      "mobile"
+    ]
+  },
+  {
+    "name": "codex-tools",
+    "url": "https://github.com/ZYQIO/codex-tools",
+    "type": "工具仓库",
+    "status": "高复用",
+    "summary": "围绕 Codex 账号管理、用量查看和 API 反代整理出来的多功能桌面工具集合。",
+    "revisit": "当你想补 Codex 工作流工具、桌面端管理能力或本地代理方案时，这个仓库很适合先回看。",
+    "tags": [
+      "codex",
+      "desktop",
+      "tauri"
+    ]
+  },
+  {
+    "name": "CLIProxyAPI",
+    "url": "https://github.com/ZYQIO/CLIProxyAPI",
+    "type": "工具仓库",
+    "status": "接口整合",
+    "summary": "把多个 CLI 能力包装成兼容 OpenAI/Gemini/Claude/Codex 接口的代理服务仓库。",
+    "revisit": "当你要恢复多模型统一接入、代理层设计或接口兼容策略时，直接回看这里。",
+    "tags": [
+      "api",
+      "proxy",
+      "go"
+    ]
+  },
+  {
+    "name": "worldmonitor",
+    "url": "https://github.com/ZYQIO/worldmonitor",
+    "type": "后台或中台应用",
+    "status": "产品尝试",
+    "summary": "偏信息态势感知方向的数据看板项目，核心是 AI 驱动的实时聚合与监控界面。",
+    "revisit": "当你需要找大屏/看板思路、信息聚合产品方向或复杂前端组织方式时，优先回看它。",
+    "tags": [
+      "dashboard",
+      "ai",
+      "monitoring"
+    ]
+  }
+]

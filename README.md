@@ -18,6 +18,7 @@
 
 - `docs/index.html`: 首页
 - `docs/data/posts.json`: 周刊索引
+- `docs/data/repo-focus.json`: 最近关注的公开仓库清单
 - `docs/posts/*.html`: 每一期周刊页面
 - `scripts/new-weekly-post.ps1`: 生成新一期周刊页面并更新索引
 
@@ -26,3 +27,9 @@
 - 周刊里只放适合公开的内容
 - 私有仓库、账号、路径、部署信息不要直接放进站点
 - 私有资产继续记录在 `personal-dev-notes` 这类私有仓库里
+
+## 首页建议维护点
+
+- `repo-focus.json` 只放适合公开展示的仓库
+- 每次周刊主线变化时，可以同步更新最近关注仓库
+- 首页的重点不是展示很多，而是让你下次回来能马上知道先看什么

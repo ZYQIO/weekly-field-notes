@@ -15,23 +15,40 @@
     <header class="hero">
       <div class="hero-copy">
         <p class="eyebrow">Weekly Field Notes</p>
-        <h1>把每周做过的事，整理成以后还能看懂的上下文。</h1>
+        <h1>每次回来，都能立刻知道最近该看什么。</h1>
         <p class="hero-text">
-          这里记录每周回顾、工具观察、仓库整理、AI 实验和下一步动作。
-          公开站点只保留适合公开的内容，私有细节继续沉淀在私有文档仓库里。
+          这里不只是周刊归档，更是一个公开的回看入口。
+          你可以先读最新一期，再看最近关注仓库，最后决定这周要不要继续补一篇新的记录。
         </p>
         <div class="hero-actions">
           <a class="button primary" href="#latest">查看最新一期</a>
-          <a class="button ghost" href="#archive">浏览归档</a>
+          <a class="button ghost" href="#focus">最近关注仓库</a>
+        </div>
+        <div id="hero-stats" class="snapshot-grid">
+          <article class="snapshot-card">
+            <p class="snapshot-label">周刊数量</p>
+            <strong>--</strong>
+            <span>正在加载</span>
+          </article>
+          <article class="snapshot-card">
+            <p class="snapshot-label">最近更新</p>
+            <strong>--</strong>
+            <span>正在加载</span>
+          </article>
+          <article class="snapshot-card">
+            <p class="snapshot-label">关注仓库</p>
+            <strong>--</strong>
+            <span>正在加载</span>
+          </article>
         </div>
       </div>
       <aside class="hero-panel">
-        <p class="panel-label">固定栏目</p>
+        <p class="panel-label">打开站点先看</p>
         <ul class="panel-list">
-          <li>本周回顾</li>
-          <li>仓库回看</li>
-          <li>工具/配置记录</li>
-          <li>下周行动</li>
+          <li>先读最新一期，恢复最近一周主线</li>
+          <li>再看最近关注仓库，找回当前值得追的方向</li>
+          <li>确认公开边界，敏感内容继续留在私有仓库</li>
+          <li>最后决定要不要补一篇新的周刊</li>
         </ul>
       </aside>
     </header>
@@ -47,27 +64,67 @@
         </article>
       </section>
 
+      <section id="focus" class="section">
+        <div class="section-head">
+          <p class="section-kicker">Focus</p>
+          <h2>最近关注仓库</h2>
+        </div>
+        <div class="focus-layout">
+          <article id="focus-spotlight" class="feature-card spotlight-card">
+            <p class="muted">正在加载重点仓库...</p>
+          </article>
+          <div id="repo-focus-list" class="focus-grid">
+            <p class="muted">正在加载仓库清单...</p>
+          </div>
+        </div>
+      </section>
+
       <section class="section grid-section">
         <div class="section-head">
-          <p class="section-kicker">Rhythm</p>
-          <h2>每期建议结构</h2>
+          <p class="section-kicker">Revisit</p>
+          <h2>每次打开站点时可以这样用</h2>
         </div>
         <div class="grid-cards">
           <article class="mini-card">
-            <h3>本周做了什么</h3>
-            <p>用三到五句话交代这周最关键的进展，不必追求完整，但要保证未来能快速恢复上下文。</p>
+            <h3>先恢复上下文</h3>
+            <p>先读最新一期的标题和摘要，找回最近一周主线，不用一开始就翻很长的归档。</p>
           </article>
           <article class="mini-card">
-            <h3>值得回看的仓库</h3>
-            <p>记录最近碰过的公开仓库、重点模块、遇到的问题和当时的判断，避免几个月后完全失忆。</p>
+            <h3>再看重点仓库</h3>
+            <p>把最近最值得回看的公开仓库单独列出来，避免每次都从几十个项目里盲找。</p>
           </article>
           <article class="mini-card">
-            <h3>配置与工具变化</h3>
-            <p>只记关键变化：换了什么、为什么换、有没有副作用，别把周刊写成流水账。</p>
+            <h3>确认公开边界</h3>
+            <p>公开站点只放适合公开的回顾和方法，私有背景、路径和敏感配置继续放私有仓库。</p>
           </article>
           <article class="mini-card">
-            <h3>下周行动</h3>
-            <p>给下一周留 2 到 4 个动作项，最好是可以直接开工的句子，而不是空泛目标。</p>
+            <h3>给下次留入口</h3>
+            <p>每篇周刊最好都留 2 到 4 个可直接执行的动作，这样下次回来可以立刻接着干。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head">
+          <p class="section-kicker">Checklist</p>
+          <h2>下一期周刊最好别漏掉</h2>
+        </div>
+        <div class="grid-cards">
+          <article class="mini-card">
+            <h3>这周最关键的一个判断</h3>
+            <p>不是把事情全记下来，而是把最影响后续行动的那一个判断写清楚。</p>
+          </article>
+          <article class="mini-card">
+            <h3>本周最值得回看的公开仓库</h3>
+            <p>优先写 1 到 3 个，重点说为什么下次还会回来翻，而不是铺一堆清单。</p>
+          </article>
+          <article class="mini-card">
+            <h3>工具或配置的变化</h3>
+            <p>写变化、原因和副作用，未来回看时最容易节省时间的就是这类信息。</p>
+          </article>
+          <article class="mini-card">
+            <h3>下周起手动作</h3>
+            <p>用一句可执行的话结尾，确保下一次打开站点时知道从哪里开始。</p>
           </article>
         </div>
       </section>
